@@ -89,6 +89,24 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Petpooja Agentic Access](https://apis.io/agentic-access/petpooja/petpooja-agentic-access/)
 
+#### JSON Schema (7)
+
+The data models the API reads and writes.
+
+- [FetchMenuRequest](https://apis.io/schemas/petpooja/petpooja-fetch-menu-request/)
+- [GenericResponse](https://apis.io/schemas/petpooja/petpooja-generic-response/)
+- [ItemStockRequest](https://apis.io/schemas/petpooja/petpooja-item-stock-request/)
+- [MenuResponse](https://apis.io/schemas/petpooja/petpooja-menu-response/)
+- [SaveOrderRequest](https://apis.io/schemas/petpooja/petpooja-save-order-request/)
+- [SaveOrderResponse](https://apis.io/schemas/petpooja/petpooja-save-order-response/)
+- [StoreStatusRequest](https://apis.io/schemas/petpooja/petpooja-store-status-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Petpooja Context](https://apis.io/jsonld/petpooja/petpooja-context/)
+
 #### Collections (5)
 
 Postman and Open Collection request collections.
@@ -98,6 +116,12 @@ Postman and Open Collection request collections.
 - [Petpooja Online Ordering Menu Orders API](https://apis.io/collections/petpooja/open-petpooja-orders-api/)
 - [Petpooja Online Ordering Menu Stock API](https://apis.io/collections/petpooja/open-petpooja-stock-api/)
 - [Petpooja Online Ordering Menu Stores API](https://apis.io/collections/petpooja/open-petpooja-stores-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Petpooja API Rules](https://apis.io/rules/petpooja/petpooja-rules/)
 
 #### Security (3)
 
@@ -131,21 +155,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.petpooja.com)
 - [Documentation](https://onlineorderingapisv210.docs.apiary.io/)
+- [Pricing](https://www.petpooja.com/poss/pricing)
+- [Support](https://www.petpooja.com/poss/support)
+- [Blog](https://blog.petpooja.com/)
+- [Security](https://www.petpooja.com/security)
+- [Trust centre](https://trust.petpooja.com/)
+- [Terms of service](https://www.petpooja.com/terms-and-conditions)
+- [Privacy policy](https://www.petpooja.com/privacy-and-policy)
 
 ## API Evangelist rating
 
-**Kin Score 25.2** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 29.5** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 48.2 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Discoverability | 73.2 |
+| Contract quality | 52.5 |
+| Contract governance | 13.6 |
+| Operational transparency | 16.7 |
 | Developer ergonomics | 21.4 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 17.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -168,6 +199,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 17.6** — Horizontal (data, software, accessibility, platform)
 
