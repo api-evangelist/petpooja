@@ -155,6 +155,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.petpooja.com)
 - [Documentation](https://onlineorderingapisv210.docs.apiary.io/)
+- [Getting started](https://www.petpooja.com/poss)
 - [Pricing](https://www.petpooja.com/poss/pricing)
 - [Support](https://www.petpooja.com/poss/support)
 - [Blog](https://blog.petpooja.com/)
